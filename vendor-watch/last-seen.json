@@ -1,0 +1,41 @@
+{
+  "aws-provider": {
+    "candidate_notes": [
+      "resource/aws_networksecuritymanager_scope: Retry creation while the account is being onboarded to Network Security Manager ([#51209](https://github.com/hashicorp/terraform-provider-aws/issues/51209))",
+      "resource/aws_route53domains_delegation_signer_record: Fix resources created before v6.70.0 being removed from state on refresh ([#50944](https://github.com/hashicorp/terraform-provider-aws/issues/50944))"
+    ],
+    "id": "aws-provider",
+    "published_at": "2026-11-23T23:04:00Z",
+    "source": "https://api.github.com/repos/hashicorp/terraform-provider-aws/releases/latest",
+    "status": "OK",
+    "url": "https://github.com/hashicorp/terraform-provider-aws/releases/tag/v6.74.0",
+    "version": "v6.74.0"
+  },
+  "azurerm-provider": {
+    "candidate_notes": [],
+    "id": "azurerm-provider",
+    "published_at": "2026-11-24T00:29:13Z",
+    "source": "https://api.github.com/repos/hashicorp/terraform-provider-azurerm/releases/latest",
+    "status": "OK",
+    "url": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.15.0",
+    "version": "v5.15.0"
+  },
+  "google-provider": {
+    "candidate_notes": [],
+    "id": "google-provider",
+    "published_at": "2026-11-17T19:43:15Z",
+    "source": "https://api.github.com/repos/hashicorp/terraform-provider-google/releases/latest",
+    "status": "OK",
+    "url": "https://github.com/hashicorp/terraform-provider-google/releases/tag/v8.12.0",
+    "version": "v8.12.0"
+  },
+  "terraform": {
+    "candidate_notes": [],
+    "id": "terraform",
+    "published_at": "2026-11-11T11:56:51Z",
+    "source": "https://api.github.com/repos/hashicorp/terraform/releases/latest",
+    "status": "OK",
+    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2",
+    "version": "v1.17.2"
+  }
+}
