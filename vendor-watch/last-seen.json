@@ -1,0 +1,44 @@
+{
+  "aws-provider": {
+    "candidate_notes": [
+      "BREAKING CHANGES:",
+      "data-source/aws_efs_file_system: List tags with `ListTagsForResource` instead of the deprecated `DescribeTags` API. Requires the `elasticfilesystem:ListTagsForResource` IAM permission ([#49938](https://github.com/hashicorp/terraform-provide",
+      "resource/aws_efs_file_system: List tags with `ListTagsForResource` instead of the deprecated `DescribeTags` API. Requires the `elasticfilesystem:ListTagsForResource` IAM permission ([#49938](https://github.com/hashicorp/terraform-provider-a",
+      "data-source/aws_efs_access_point: Fix `DescribeTags ... ValidationException: 1 validation error detected: Value '...' at 'fileSystemId' failed to satisfy constraint: Member must satisfy regular expression pattern: ...` errors by listing tag",
+      "resource/aws_efs_access_point: Fix `DescribeTags ... ValidationException: 1 validation error detected: Value '...' at 'fileSystemId' failed to satisfy constraint: Member must satisfy regular expression pattern: ...` errors by listing tags w"
+    ],
+    "id": "aws-provider",
+    "published_at": "2026-12-03T20:03:06Z",
+    "source": "https://api.github.com/repos/hashicorp/terraform-provider-aws/releases/latest",
+    "status": "OK",
+    "url": "https://github.com/hashicorp/terraform-provider-aws/releases/tag/v6.75.0",
+    "version": "v6.75.0"
+  },
+  "azurerm-provider": {
+    "candidate_notes": [],
+    "id": "azurerm-provider",
+    "published_at": "2026-12-03T17:09:09Z",
+    "source": "https://api.github.com/repos/hashicorp/terraform-provider-azurerm/releases/latest",
+    "status": "OK",
+    "url": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.16.0",
+    "version": "v5.16.0"
+  },
+  "google-provider": {
+    "candidate_notes": [],
+    "id": "google-provider",
+    "published_at": "2026-11-17T19:43:15Z",
+    "source": "https://api.github.com/repos/hashicorp/terraform-provider-google/releases/latest",
+    "status": "OK",
+    "url": "https://github.com/hashicorp/terraform-provider-google/releases/tag/v8.12.0",
+    "version": "v8.12.0"
+  },
+  "terraform": {
+    "candidate_notes": [],
+    "id": "terraform",
+    "published_at": "2026-12-02T13:43:10Z",
+    "source": "https://api.github.com/repos/hashicorp/terraform/releases/latest",
+    "status": "OK",
+    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+    "version": "v1.17.3"
+  }
+}
